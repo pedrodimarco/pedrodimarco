@@ -4,10 +4,10 @@ I'm a full-stack developer from Uruguay. I enjoy building web and mobile applica
 
 I work mainly with React, TypeScript and Node.js. I also develop with Java, Spring Boot and PostgreSQL.
 
-## Currently working on...
+## Currently working on
 
 - **[Falta uno](https://github.com/pedrodimarco/falta-uno)** — An app for organizing games, managing player spots and waitlists. It includes a web app, an API and a mobile app.
-- **[SIENEP Backend](https://github.com/pedrodimarco/sienep-backend)** — An academic API for supporting students with personalized educational needs, built with Java, Spring Boot and PostgreSQL.
+- **SIENEP** — An academic system for supporting students with personalized educational needs. I'm working on both the [frontend](https://github.com/pedrodimarco/sienep-frontend) and the [backend](https://github.com/pedrodimarco/sienep-backend), which is built with Java, Spring Boot and PostgreSQL.
 
 ## Contact
 
