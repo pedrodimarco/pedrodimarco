@@ -7,7 +7,7 @@ I work mainly with React, TypeScript and Node.js. I also develop with Java, Spri
 ## Currently working on
 
 - **[Falta uno](https://github.com/pedrodimarco/falta-uno)** — An app for organizing games, managing player spots and waitlists. It includes a web app, an API and a mobile app.
-- **SIENEP** — An academic system for supporting students with personalized educational needs. I'm working on both the [frontend](https://github.com/pedrodimarco/sienep-frontend) and the [backend](https://github.com/pedrodimarco/sienep-backend), which is built with Java, Spring Boot and PostgreSQL.
+- **SIENEP** — An academic system for supporting students with personalized educational needs. I'm working on both the [frontend](https://github.com/pedrodimarco/sienep-frontend), built with Next.js, React, TypeScript and Tailwind CSS, and the [backend](https://github.com/pedrodimarco/sienep-backend), built with Java, Spring Boot and PostgreSQL.
 
 ## Contact
 
